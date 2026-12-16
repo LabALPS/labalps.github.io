@@ -8,6 +8,9 @@ nav: false
 
 {% include diss2027_nav.liquid %}
 
+
+Please use the [Online Registration Form]( https://eventregistration.unibz.it/Login.asp?IDcommessa=UN27003&Lang=EN) to register.
+
 ## Registration fees 
 
 - **Full Registration**: 120€
@@ -15,7 +18,13 @@ nav: false
 - **ISCA Member**: 100€
 - **ISCA Student**: 70€
 
-**The DiSS workshop is sponsored by ISCA. As such, there will be three ISCA grants available  to support the participation of students and early-career scientists!**
+**The DiSS workshop is sponsored by ISCA. As such, there are three [ISCA grants](https://isca-speech.org/Grants) available  to support the participation of students and early-career scientists!**
+
+Registration fee includes: 
+
+- Lunch
+- Refreshments during coffee breaks
+- Farewell drink
 
 ---
 

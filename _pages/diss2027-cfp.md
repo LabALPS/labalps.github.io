@@ -14,7 +14,7 @@ We are pleased to announce the 13th edition of the DiSS workshop (Disfluency in 
 
 Established in 1999, the DiSS workshop series provides an interdisciplinary forum for researchers interested in disfluency and spontaneous speech. It brings together  researchers from a wide range of disciplines and welcomes studies on disfluency in spontaneous speech.
 
-The DiSS workshop is sponsored by ISCA. As such, there will be three ISCA grants available  to support the participation of students and early-career scientists!
+The DiSS workshop is sponsored by ISCA. As such, there are three [ISCA grants](https://isca-speech.org/Grants) available  to support the participation of students and early-career scientists!
 
 Submissions are encouraged from all fields that deal with disfluency, paralinguistics, and other related phenomena. This includes, among others: psychology, neuropsychology and neurocognition, psycholinguistics, linguistics, conversation analysis, computational linguistics, speech technology, gesture analysis, dialogue systems, speech production and perception.
 
