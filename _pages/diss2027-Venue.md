@@ -17,7 +17,9 @@ nav: false
 </div>
 
 Free University of Bozen-Bolzano
+
 [Main Campus](https://maps.app.goo.gl/zrxf4pFEEf4PNPAo9), room C3.06
+
 39100, Bozen, Italy
 
 Find [information on travel, accommodation, sightseeing and museums](https://www.unibz.it/en/events/bozen-bolzano-campus) in Bozen-Bolzano!
