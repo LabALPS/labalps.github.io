@@ -1,0 +1,16 @@
+# News shown on the DiSS 2027 home page (/events/DiSS2027/).
+# To add an item, copy a block and change date and text.
+# Order does not matter: the most recent date is always shown first.
+# Markdown works in the text: **bold**, [link](/events/DiSS2027/Program/)
+
+- date: 2026-12-16
+  text: Registration is now open! See the [registration fees](/events/DiSS2027/Registration/)."
+
+- date: 2026-12-01
+  text: "Camera-ready papers are due on **21 December 2026**. See all [important dates](/events/DiSS2027/Callforpapers/#important-dates)."
+
+- date: 2026-11-17
+  text: "The general registration deadline is **10 January 2027**. See the [registration fees](/events/DiSS2027/Registration/)."
+
+- date: 2026-08-10
+  text: "Three **ISCA grants** are available to support the participation of students and early-career scientists."

@@ -9,7 +9,7 @@ nav: false
 {% include diss2027_nav.liquid %}
 
 
-Please use the [Online Registration Form]( https://eventregistration.unibz.it/Login.asp?IDcommessa=UN27003&Lang=EN) to register.
+Please use the [Online Registration Form](https://eventregistration.unibz.it/Login.asp?IDcommessa=UN27003&Lang=EN) to register.
 
 ## Registration fees 
 

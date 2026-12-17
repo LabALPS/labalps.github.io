@@ -1,0 +1,49 @@
+{% assign diss_news = site.data.diss2027_news | sort: 'date' | reverse %}
+{% if diss_news.size > 0 %}
+<section class="diss-news" aria-labelledby="news">
+  <h2 id="news">News</h2>
+  <ul>
+    {% for item in diss_news %}
+    <li>
+      <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%-d %b %Y' }}</time>
+      <div>{{ item.text | markdownify | strip }}</div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<style>
+  .diss-news ul {
+    list-style: none;
+    max-width: 680px;
+    margin: 1.5rem auto 0;
+    padding: 0;
+    text-align: left;
+  }
+  .diss-news li {
+    display: flex;
+    gap: 0.25rem 1.5rem;
+    padding: 0.8rem 0;
+    border-top: 1px solid var(--global-divider-color);
+  }
+  .diss-news li:first-child {
+    border-top: 0;
+  }
+  .diss-news time {
+    flex: 0 0 7rem;
+    color: var(--global-theme-color);
+    font-weight: 600;
+  }
+  .diss-news p {
+    margin: 0;
+  }
+  @media (max-width: 576px) {
+    .diss-news li {
+      flex-direction: column;
+    }
+    .diss-news time {
+      flex-basis: auto;
+    }
+  }
+</style>
+{% endif %}
