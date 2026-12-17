@@ -43,7 +43,7 @@ nav: false
 <img src="/assets/img/Aurelie_resized.png" alt="Aurélie Pistono">
 <div markdown="1">
 
-## Aurélie Pistono (https://sites.google.com/view/apistono/accueil){:target="_blank" rel="noopener"}
+## [Aurélie Pistono](https://sites.google.com/view/apistono/accueil){:target="_blank" rel="noopener"}
 
 <p class="affiliation">CLLE lab, University of Toulouse</p>
 
