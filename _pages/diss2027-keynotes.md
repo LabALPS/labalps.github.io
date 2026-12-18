@@ -47,9 +47,9 @@ nav: false
 
 <p class="affiliation">CLLE lab, University of Toulouse</p>
 
-### Title to be announced
+### Why are we disfluent, and why in so many different ways?
 
-**Abstract.** To be announced.
+**Abstract.** From a cognitive perspective, disfluencies are often taken as evidence of difficulty in language production. But how much can we infer about the source of a difficulty from the way someone hesitates? Drawing on studies with clinical populations and experimental work on connected speech, I will show that disfluencies can arise for reasons beyond language production itself and that different linguistic demands give rise to partly overlapping patterns of disfluency. I will then consider how communicative goals shape these patterns and what it means to describe a disfluency as strategic. Finally, I will discuss different perspectives on how disfluencies reflect both the demands people face and how they manage those demands.
 
 
 
@@ -67,9 +67,9 @@ nav: false
 
 <p class="affiliation">Signal Processing and Speech Communication Laboratory, Graz University of Technology</p>
 
-### Title to be announced
+### Comparing the Impact of Disfluencies on Human and Machine Intelligibility of Spontaneous Speech
 
-**Abstract.** To be announced.
+**Abstract.** One salient and frequent characteristic of spontaneous speech are disfluencies in various forms, whose impact on intelligibility may depend on their form and the context in which they occur. This talk brings together findings from recent research investigating how different types of disfluencies affect human speech recognition (HSR) and automatic speech recognition (ASR). Drawing on studies of non-lexical sound labeling, various filler particles, and syntactically disfluent utterances, I will show that both humans and ASR systems may struggle with disfluent speech, but not necessarily in the same ways or to the same extent. I will also discuss how disfluencies influence perceived fluency, clarity, and understandability. By combining quantitative and qualitative analysis methods and examining both human and machine performance, the talk highlights the value of an integrated approach to increase our understanding of spontaneous speech processing.
 
 
 </div>
