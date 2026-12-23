@@ -116,8 +116,8 @@ Farhat Jabeen <small>(*Bielefeld University, Germany*)</small>
 | Topic | Contributors |
 |---|---|
 | **Electromagnetic Articulography for Disfluency Research** | Malte Belz, Simon Betz, Tine Mooshammer, Petra Wagner |
-| **Prosodic phrasing** | Farhat Jabeen, Severyna Yakubych |
-| **Speech recognition systems for disfluency research** | Loredana Schettino, Marta Maffia, Vincenzo Norman Vitale |
+| **Prosodic Phrasing** | Farhat Jabeen, Severyna Yakubych |
+| **Speech Recognition Systems for Disfluency Research** | Loredana Schettino, Marta Maffia, Vincenzo Norman Vitale |
 | **General discussion** | 
 
 ### Closing remarks
