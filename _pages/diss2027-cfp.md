@@ -22,11 +22,11 @@ Submissions are encouraged from all fields that deal with disfluency, paralingui
 
 ## Important dates
 
-- **Paper submission deadline**: <del>05 Oct. 2026</del> <strong style="color: #d9534f;">15 Oct. 2026 (extended)</strong>
-- **Notification of acceptance**: <del>13 Nov. 2026</del> <strong style="color: #d9534f;">27 Nov. 2026</strong>
-- **Camera-ready version due**: <del>1 Dec. 2026</del> <strong style="color: #d9534f;">21 Dec. 2026 </strong>
-- **Author registration deadline**: <del>7 Dec. 2026</del> <strong style="color: #d9534f;">21 Dec. 2026</strong>
-- **Registration Deadline**: 10 Jan. 2027
+- **Paper submission deadline**: 15 Oct. 2026
+- **Notification of acceptance**: 27 Nov. 2026
+- **Camera-ready version due**: 21 Dec. 2026
+- **Author registration deadline**: 21 Dec. 2026
+- **Registration Deadline**: 15 Jan. 2027
 - **DiSS Workshop**: 4-5 Feb. 2027
 
 ---
