@@ -69,6 +69,9 @@ Aurélie Pistono<br>
 | 16:25 – 16:50 | **Silent pauses, gestures, and their temporal overlap in L1 Finnish and L2 English interactions**<br>Pauliina Peltonen<sup>1</sup>, Loulou Kosmala<sup>2</sup><br><small><sup>1</sup>*University of Turku*; <sup>2</sup>*Université Paris-Est Créteil*</small> |
 | 16:50 – 17:15 | **Filled-Pause Use and Convergence in L1 and L2 Four-Party Interactions**<br>Stefan Benus, Lucia Mareková<br><small>*Constantine the Philosopher University in Nitra*</small> |
 
+### Social Dinner
+**19:30**
+
 ---
 
 ## Friday, 5 February
